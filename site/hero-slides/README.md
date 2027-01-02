@@ -30,3 +30,7 @@ Keep the screenshot's own proportions: crop it to the screen's shape, never stre
 - `pixabay-4631194.jpg`: a woman carrying wrapped gifts on a snowy street.
 
 The `.json` files hold the source and licence. Pixabay's large versions (1280 px tall), backgrounds not cut out.
+
+## Gift slide photo without a season (owner, 2 Jan 2027)
+
+- `gift-signal.jpg`: hands holding a gold gift box with a glowing signal rising from it, 853x1280. Pixabay 2458012, the signal added with AI (`gift-signal.jpg.json`). In use on the site as `esimtime-fe/public/assets/images/landing-page/hero/gift-signal.jpg` from 2 Jan 2027, in place of `pixabay-4631194.jpg`.
